@@ -2,10 +2,10 @@
   "meta": {
     "shop": "Elan Clothing (elanclothing.in)",
     "currency": "INR",
-    "generated_at": "2026-12-10T00:35:48Z",
+    "generated_at": "2026-12-11T00:35:18Z",
     "range": {
       "from": "2026-06-25",
-      "to": "2026-12-10"
+      "to": "2026-12-11"
     },
     "notes": [
       "Gross Sales, Discounts, AOV and Sessions are sourced from Shopify's ShopifyQL 'sales' and 'sessions' datasets. Conversion% is computed as Orders / Sessions.",
@@ -1992,10 +1992,10 @@
       "ad_spend": 25605.82,
       "roas": 5.81,
       "discount_pct": 4.25,
-      "cod_orders": 32,
-      "prepaid_orders": 59,
-      "cod_order_pct": 35.2,
-      "prepaid_order_pct": 64.8
+      "cod_orders": 0,
+      "prepaid_orders": 0,
+      "cod_order_pct": 0,
+      "prepaid_order_pct": 0
     },
     {
       "date": "2026-10-13",
@@ -2425,7 +2425,7 @@
       "roas": 3.9,
       "discount_pct": 5.44,
       "cod_orders": 2,
-      "prepaid_orders": 95,
+      "prepaid_orders": 94,
       "cod_order_pct": 2.1,
       "prepaid_order_pct": 97.9
     },
@@ -2766,10 +2766,10 @@
       "ad_spend": 22384.22,
       "roas": 6.98,
       "discount_pct": 5.39,
-      "cod_orders": 10,
-      "prepaid_orders": 96,
-      "cod_order_pct": 9.4,
-      "prepaid_order_pct": 90.6
+      "cod_orders": 9,
+      "prepaid_orders": 95,
+      "cod_order_pct": 8.7,
+      "prepaid_order_pct": 91.3
     },
     {
       "date": "2026-11-25",
@@ -2785,9 +2785,9 @@
       "roas": 5.68,
       "discount_pct": 5.57,
       "cod_orders": 8,
-      "prepaid_orders": 94,
-      "cod_order_pct": 7.8,
-      "prepaid_order_pct": 92.2
+      "prepaid_orders": 93,
+      "cod_order_pct": 7.9,
+      "prepaid_order_pct": 92.1
     },
     {
       "date": "2026-11-26",
@@ -2803,7 +2803,7 @@
       "roas": 6.25,
       "discount_pct": 7.18,
       "cod_orders": 6,
-      "prepaid_orders": 130,
+      "prepaid_orders": 129,
       "cod_order_pct": 4.4,
       "prepaid_order_pct": 95.6
     },
@@ -2820,10 +2820,10 @@
       "ad_spend": 29035.97,
       "roas": 5.8,
       "discount_pct": 8.33,
-      "cod_orders": 4,
+      "cod_orders": 3,
       "prepaid_orders": 118,
-      "cod_order_pct": 3.3,
-      "prepaid_order_pct": 96.7
+      "cod_order_pct": 2.5,
+      "prepaid_order_pct": 97.5
     },
     {
       "date": "2026-11-28",
@@ -2838,10 +2838,10 @@
       "ad_spend": 23860.03,
       "roas": 6.94,
       "discount_pct": 7.97,
-      "cod_orders": 12,
-      "prepaid_orders": 113,
-      "cod_order_pct": 9.6,
-      "prepaid_order_pct": 90.4
+      "cod_orders": 10,
+      "prepaid_orders": 110,
+      "cod_order_pct": 8.3,
+      "prepaid_order_pct": 91.7
     },
     {
       "date": "2026-11-29",
@@ -2856,10 +2856,10 @@
       "ad_spend": 25713.94,
       "roas": 6.63,
       "discount_pct": 6.68,
-      "cod_orders": 9,
-      "prepaid_orders": 107,
-      "cod_order_pct": 7.8,
-      "prepaid_order_pct": 92.2
+      "cod_orders": 5,
+      "prepaid_orders": 108,
+      "cod_order_pct": 4.4,
+      "prepaid_order_pct": 95.6
     },
     {
       "date": "2026-11-30",
@@ -2874,10 +2874,10 @@
       "ad_spend": 27146.68,
       "roas": 6.12,
       "discount_pct": 6.93,
-      "cod_orders": 11,
-      "prepaid_orders": 103,
-      "cod_order_pct": 9.6,
-      "prepaid_order_pct": 90.4
+      "cod_orders": 6,
+      "prepaid_orders": 105,
+      "cod_order_pct": 5.4,
+      "prepaid_order_pct": 94.6
     },
     {
       "date": "2026-12-01",
@@ -2892,10 +2892,10 @@
       "ad_spend": 26443.44,
       "roas": 5.4,
       "discount_pct": 4.65,
-      "cod_orders": 11,
-      "prepaid_orders": 95,
-      "cod_order_pct": 10.4,
-      "prepaid_order_pct": 89.6
+      "cod_orders": 7,
+      "prepaid_orders": 96,
+      "cod_order_pct": 6.8,
+      "prepaid_order_pct": 93.2
     },
     {
       "date": "2026-12-02",
@@ -2910,10 +2910,10 @@
       "ad_spend": 24551.79,
       "roas": 6.22,
       "discount_pct": 6.24,
-      "cod_orders": 22,
-      "prepaid_orders": 79,
-      "cod_order_pct": 21.8,
-      "prepaid_order_pct": 78.2
+      "cod_orders": 14,
+      "prepaid_orders": 85,
+      "cod_order_pct": 14.1,
+      "prepaid_order_pct": 85.9
     },
     {
       "date": "2026-12-03",
@@ -2928,10 +2928,10 @@
       "ad_spend": 25475.12,
       "roas": 5.08,
       "discount_pct": 4.7,
-      "cod_orders": 19,
-      "prepaid_orders": 92,
-      "cod_order_pct": 17.1,
-      "prepaid_order_pct": 82.9
+      "cod_orders": 14,
+      "prepaid_orders": 93,
+      "cod_order_pct": 13.1,
+      "prepaid_order_pct": 86.9
     },
     {
       "date": "2026-12-04",
@@ -2946,10 +2946,10 @@
       "ad_spend": 25491.9,
       "roas": 5.02,
       "discount_pct": 4.29,
-      "cod_orders": 34,
-      "prepaid_orders": 72,
-      "cod_order_pct": 32.1,
-      "prepaid_order_pct": 67.9
+      "cod_orders": 24,
+      "prepaid_orders": 78,
+      "cod_order_pct": 23.5,
+      "prepaid_order_pct": 76.5
     },
     {
       "date": "2026-12-05",
@@ -2964,10 +2964,10 @@
       "ad_spend": 25324.8,
       "roas": 4.84,
       "discount_pct": 5.41,
-      "cod_orders": 22,
+      "cod_orders": 20,
       "prepaid_orders": 83,
-      "cod_order_pct": 21.0,
-      "prepaid_order_pct": 79.0
+      "cod_order_pct": 19.4,
+      "prepaid_order_pct": 80.6
     },
     {
       "date": "2026-12-06",
@@ -2982,10 +2982,10 @@
       "ad_spend": 28166.91,
       "roas": 5.16,
       "discount_pct": 4.98,
-      "cod_orders": 41,
-      "prepaid_orders": 86,
-      "cod_order_pct": 32.3,
-      "prepaid_order_pct": 67.7
+      "cod_orders": 36,
+      "prepaid_orders": 91,
+      "cod_order_pct": 28.3,
+      "prepaid_order_pct": 71.7
     },
     {
       "date": "2026-12-07",
@@ -3000,10 +3000,10 @@
       "ad_spend": 25844.54,
       "roas": 5.16,
       "discount_pct": 5.88,
-      "cod_orders": 32,
+      "cod_orders": 30,
       "prepaid_orders": 70,
-      "cod_order_pct": 31.4,
-      "prepaid_order_pct": 68.6
+      "cod_order_pct": 30.0,
+      "prepaid_order_pct": 70.0
     },
     {
       "date": "2026-12-08",
@@ -3015,7 +3015,7 @@
       "sessions": 6156,
       "conversion_rate": 2.047,
       "aov": 1158.99,
-      "ad_spend": 25471.9,
+      "ad_spend": 25472.36,
       "roas": 5.73,
       "discount_pct": 5.37,
       "cod_orders": 41,
@@ -3033,8 +3033,8 @@
       "sessions": 6147,
       "conversion_rate": 2.034,
       "aov": 1083.76,
-      "ad_spend": 25331.32,
-      "roas": 5.35,
+      "ad_spend": 25370.0,
+      "roas": 5.34,
       "discount_pct": 5.43,
       "cod_orders": 30,
       "prepaid_orders": 84,
@@ -3043,17 +3043,35 @@
     },
     {
       "date": "2026-12-10",
-      "orders": 10,
-      "gross_sales": 11419.95,
-      "discounts": 556.68,
-      "revenue": 10863.27,
-      "quantity": 6,
-      "sessions": 794,
-      "conversion_rate": 1.259,
-      "aov": 1086.33,
-      "ad_spend": 3300.61,
-      "roas": 3.29,
-      "discount_pct": 4.87,
+      "orders": 109,
+      "gross_sales": 128594.79,
+      "discounts": 8219.25,
+      "revenue": 120375.54,
+      "quantity": 85,
+      "sessions": 6198,
+      "conversion_rate": 1.759,
+      "aov": 1104.36,
+      "ad_spend": 25016.42,
+      "roas": 4.81,
+      "discount_pct": 6.39,
+      "cod_orders": 29,
+      "prepaid_orders": 84,
+      "cod_order_pct": 25.7,
+      "prepaid_order_pct": 74.3
+    },
+    {
+      "date": "2026-12-11",
+      "orders": 16,
+      "gross_sales": 15891.37,
+      "discounts": 913.48,
+      "revenue": 14977.89,
+      "quantity": 15,
+      "sessions": 816,
+      "conversion_rate": 1.961,
+      "aov": 936.12,
+      "ad_spend": 2468.82,
+      "roas": 6.07,
+      "discount_pct": 5.75,
       "cod_orders": 0,
       "prepaid_orders": 0,
       "cod_order_pct": 0,
@@ -3393,10 +3411,10 @@
       "ad_spend": 165279.69,
       "roas": 5.26,
       "discount_pct": 5.33,
-      "cod_orders": 47,
-      "prepaid_orders": 469,
-      "cod_order_pct": 9.1,
-      "prepaid_order_pct": 90.9,
+      "cod_orders": 15,
+      "prepaid_orders": 410,
+      "cod_order_pct": 3.5,
+      "prepaid_order_pct": 96.5,
       "period": "2026-W42",
       "label": "2026-10-12 to 2026-10-18",
       "days_in_period": 7
@@ -3454,7 +3472,7 @@
       "roas": 4.82,
       "discount_pct": 6.31,
       "cod_orders": 17,
-      "prepaid_orders": 609,
+      "prepaid_orders": 608,
       "cod_order_pct": 2.7,
       "prepaid_order_pct": 97.3,
       "period": "2026-W45",
@@ -3513,10 +3531,10 @@
       "ad_spend": 181310.79,
       "roas": 6.26,
       "discount_pct": 6.89,
-      "cod_orders": 52,
-      "prepaid_orders": 762,
-      "cod_order_pct": 6.4,
-      "prepaid_order_pct": 93.6,
+      "cod_orders": 44,
+      "prepaid_orders": 757,
+      "cod_order_pct": 5.5,
+      "prepaid_order_pct": 94.5,
       "period": "2026-W48",
       "label": "2026-11-23 to 2026-11-29",
       "days_in_period": 7
@@ -3533,33 +3551,33 @@
       "ad_spend": 182600.64,
       "roas": 5.41,
       "discount_pct": 5.39,
-      "cod_orders": 160,
-      "prepaid_orders": 610,
-      "cod_order_pct": 20.8,
-      "prepaid_order_pct": 79.2,
+      "cod_orders": 121,
+      "prepaid_orders": 631,
+      "cod_order_pct": 16.1,
+      "prepaid_order_pct": 83.9,
       "period": "2026-W49",
       "label": "2026-11-30 to 2026-12-06",
       "days_in_period": 7
     },
     {
-      "orders": 367,
-      "gross_sales": 450719.43,
-      "discounts": 24956.24,
-      "revenue": 425763.19,
-      "quantity": 345,
-      "sessions": 19356,
-      "conversion_rate": 1.896,
-      "aov": 1228.12,
-      "ad_spend": 79948.37,
-      "roas": 5.33,
-      "discount_pct": 5.54,
-      "cod_orders": 103,
-      "prepaid_orders": 234,
-      "cod_order_pct": 30.6,
-      "prepaid_order_pct": 69.4,
+      "orders": 482,
+      "gross_sales": 583785.64,
+      "discounts": 33532.29,
+      "revenue": 550253.35,
+      "quantity": 439,
+      "sessions": 25576,
+      "conversion_rate": 1.885,
+      "aov": 1211.17,
+      "ad_spend": 104172.14,
+      "roas": 5.28,
+      "discount_pct": 5.74,
+      "cod_orders": 130,
+      "prepaid_orders": 318,
+      "cod_order_pct": 29.0,
+      "prepaid_order_pct": 71.0,
       "period": "2026-W50",
-      "label": "2026-12-07 to 2026-12-10",
-      "days_in_period": 4
+      "label": "2026-12-07 to 2026-12-11",
+      "days_in_period": 5
     }
   ],
   "monthly": [
@@ -3655,10 +3673,10 @@
       "ad_spend": 671803.8,
       "roas": 5.55,
       "discount_pct": 5.16,
-      "cod_orders": 53,
-      "prepaid_orders": 1616,
-      "cod_order_pct": 3.2,
-      "prepaid_order_pct": 96.8,
+      "cod_orders": 21,
+      "prepaid_orders": 1557,
+      "cod_order_pct": 1.3,
+      "prepaid_order_pct": 98.7,
       "period": "2026-10",
       "label": "2026-10",
       "days_in_period": 31
@@ -3675,33 +3693,33 @@
       "ad_spend": 775352.15,
       "roas": 5.85,
       "discount_pct": 6.28,
-      "cod_orders": 156,
-      "prepaid_orders": 3052,
-      "cod_order_pct": 4.9,
-      "prepaid_order_pct": 95.1,
+      "cod_orders": 143,
+      "prepaid_orders": 3048,
+      "cod_order_pct": 4.5,
+      "prepaid_order_pct": 95.5,
       "period": "2026-11",
       "label": "2026-11",
       "days_in_period": 30
     },
     {
-      "orders": 1058,
-      "gross_sales": 1315473.73,
-      "discounts": 68817.26,
-      "revenue": 1246656.47,
-      "quantity": 1104,
-      "sessions": 57642,
-      "conversion_rate": 1.835,
-      "aov": 1243.36,
-      "ad_spend": 235402.33,
-      "roas": 5.3,
-      "discount_pct": 5.23,
-      "cod_orders": 252,
-      "prepaid_orders": 741,
-      "cod_order_pct": 25.4,
-      "prepaid_order_pct": 74.6,
+      "orders": 1173,
+      "gross_sales": 1448539.94,
+      "discounts": 77393.31,
+      "revenue": 1371146.63,
+      "quantity": 1198,
+      "sessions": 63862,
+      "conversion_rate": 1.837,
+      "aov": 1234.9,
+      "ad_spend": 259626.1,
+      "roas": 5.28,
+      "discount_pct": 5.34,
+      "cod_orders": 245,
+      "prepaid_orders": 844,
+      "cod_order_pct": 22.5,
+      "prepaid_order_pct": 77.5,
       "period": "2026-12",
       "label": "2026-12",
-      "days_in_period": 10
+      "days_in_period": 11
     }
   ]
 }
